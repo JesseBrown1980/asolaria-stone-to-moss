@@ -1,5 +1,5 @@
 {
-  "captured_at_utc": "2026-12-06T21:56:22Z",
+  "captured_at_utc": "2026-12-07T03:34:28Z",
   "registry_seats": [
     "seat-1",
     "seat-2",
@@ -1240,11 +1240,21 @@
         {
           "branch": "main",
           "conclusion": null,
+          "id": 47743283674,
+          "name": "Asolaria three-seat activity ledger",
+          "sha": "96e861e4ccc99954b8ae4754187ad4080b2039a4",
+          "status": "in_progress",
+          "updated_at": "2026-12-07T03:34:17Z",
+          "url": "https://github.com/JesseBrown1980/asolaria-stone-to-moss/actions/runs/47743283674"
+        },
+        {
+          "branch": "main",
+          "conclusion": "success",
           "id": 47706935214,
           "name": "Asolaria three-seat activity ledger",
           "sha": "4bb0378ce5a8d4a27d0ba63cdd249c875f08dc6f",
-          "status": "in_progress",
-          "updated_at": "2026-12-06T21:56:13Z",
+          "status": "completed",
+          "updated_at": "2026-12-06T21:56:55Z",
           "url": "https://github.com/JesseBrown1980/asolaria-stone-to-moss/actions/runs/47706935214"
         },
         {
@@ -1346,16 +1356,6 @@
           "status": "completed",
           "updated_at": "2026-12-02T04:37:37Z",
           "url": "https://github.com/JesseBrown1980/asolaria-stone-to-moss/actions/runs/46811121470"
-        },
-        {
-          "branch": "main",
-          "conclusion": "success",
-          "id": 46594638607,
-          "name": "Asolaria three-seat activity ledger",
-          "sha": "47083c5d703e772952eba3549d187b9abdc59c1c",
-          "status": "completed",
-          "updated_at": "2026-12-01T06:59:20Z",
-          "url": "https://github.com/JesseBrown1980/asolaria-stone-to-moss/actions/runs/46594638607"
         }
       ]
     },
@@ -1698,7 +1698,13 @@
           "sha": "8712368c851abe347ddf97a25bfbd96275d4316c"
         }
       ],
-      "errors": [],
+      "errors": [
+        {
+          "endpoint": "repos/JesseBrown1980/FOLLOW-THE-IS-NOT-THE-WILL-AND-WAS/commits",
+          "status": 502,
+          "type": "HTTPError"
+        }
+      ],
       "pull_requests": [
         {
           "github_actor": "JesseBrown1980",
@@ -2202,17 +2208,6 @@
         },
         {
           "attribution_basis": "no_explicit_seat_proof",
-          "author_label": "Kevin Crutt",
-          "branch": "agent/timed-86400-flowes-x3x3-20260731",
-          "github_actor": "kcrutt",
-          "message_title": "Publish completed 86400 FLOWes witness",
-          "seat": "unassigned",
-          "sha": "da8496a62a9f1c49f2a53baaea5de79509bc260a",
-          "timestamp_utc": "2026-08-02T21:19:24Z",
-          "url": "https://github.com/JesseBrown1980/FOLLOW-THE-IS-NOT-THE-WILL-AND-WAS/commit/da8496a62a9f1c49f2a53baaea5de79509bc260a"
-        },
-        {
-          "attribution_basis": "no_explicit_seat_proof",
           "author_label": "Jesse Daniel Brown",
           "branch": "agent-discipline-preload",
           "github_actor": "JesseBrown1980",
@@ -2291,17 +2286,6 @@
         {
           "attribution_basis": "no_explicit_seat_proof",
           "author_label": "Kevin Crutt",
-          "branch": "agent/timed-86400-flowes-x3x3-20260731",
-          "github_actor": "kcrutt",
-          "message_title": "Lock compact mint to completed output",
-          "seat": "unassigned",
-          "sha": "19380618bbaca0c2b25844b7f82b81004cc5e84e",
-          "timestamp_utc": "2026-07-31T23:41:25Z",
-          "url": "https://github.com/JesseBrown1980/FOLLOW-THE-IS-NOT-THE-WILL-AND-WAS/commit/19380618bbaca0c2b25844b7f82b81004cc5e84e"
-        },
-        {
-          "attribution_basis": "no_explicit_seat_proof",
-          "author_label": "Kevin Crutt",
           "branch": "agent/publish-liris-sh-prelight-pointer",
           "github_actor": "kcrutt",
           "message_title": "Require all compact activation surfaces",
@@ -2324,17 +2308,6 @@
         {
           "attribution_basis": "no_explicit_seat_proof",
           "author_label": "Kevin Crutt",
-          "branch": "agent/timed-86400-flowes-x3x3-20260731",
-          "github_actor": "kcrutt",
-          "message_title": "Require all compact activation surfaces",
-          "seat": "unassigned",
-          "sha": "0136eb5be0c3d365716a65cd8b05a60c822476ec",
-          "timestamp_utc": "2026-07-31T23:29:25Z",
-          "url": "https://github.com/JesseBrown1980/FOLLOW-THE-IS-NOT-THE-WILL-AND-WAS/commit/0136eb5be0c3d365716a65cd8b05a60c822476ec"
-        },
-        {
-          "attribution_basis": "no_explicit_seat_proof",
-          "author_label": "Kevin Crutt",
           "branch": "agent/publish-liris-sh-prelight-pointer",
           "github_actor": "kcrutt",
           "message_title": "Align compact gate activation surfaces",
@@ -2347,17 +2320,6 @@
           "attribution_basis": "no_explicit_seat_proof",
           "author_label": "Kevin Crutt",
           "branch": "agent/reviewer-clarity-v1-0-1-pointer",
-          "github_actor": "kcrutt",
-          "message_title": "Align compact gate activation surfaces",
-          "seat": "unassigned",
-          "sha": "12ef84607a5264109ba5e3b13489185d0300dd04",
-          "timestamp_utc": "2026-07-31T23:20:49Z",
-          "url": "https://github.com/JesseBrown1980/FOLLOW-THE-IS-NOT-THE-WILL-AND-WAS/commit/12ef84607a5264109ba5e3b13489185d0300dd04"
-        },
-        {
-          "attribution_basis": "no_explicit_seat_proof",
-          "author_label": "Kevin Crutt",
-          "branch": "agent/timed-86400-flowes-x3x3-20260731",
           "github_actor": "kcrutt",
           "message_title": "Align compact gate activation surfaces",
           "seat": "unassigned",
@@ -2380,17 +2342,6 @@
           "attribution_basis": "no_explicit_seat_proof",
           "author_label": "Kevin Crutt",
           "branch": "agent/reviewer-clarity-v1-0-1-pointer",
-          "github_actor": "kcrutt",
-          "message_title": "Clarify zero-JSON compact publication gate",
-          "seat": "unassigned",
-          "sha": "e0d5178e6e60c0c14f52689655539674ff0332e3",
-          "timestamp_utc": "2026-07-31T23:16:59Z",
-          "url": "https://github.com/JesseBrown1980/FOLLOW-THE-IS-NOT-THE-WILL-AND-WAS/commit/e0d5178e6e60c0c14f52689655539674ff0332e3"
-        },
-        {
-          "attribution_basis": "no_explicit_seat_proof",
-          "author_label": "Kevin Crutt",
-          "branch": "agent/timed-86400-flowes-x3x3-20260731",
           "github_actor": "kcrutt",
           "message_title": "Clarify zero-JSON compact publication gate",
           "seat": "unassigned",
@@ -2413,17 +2364,6 @@
           "attribution_basis": "no_explicit_seat_proof",
           "author_label": "Kevin Crutt",
           "branch": "agent/reviewer-clarity-v1-0-1-pointer",
-          "github_actor": "kcrutt",
-          "message_title": "Carry non-binary semantics into compact final",
-          "seat": "unassigned",
-          "sha": "b0ab4e83d4c975b094ee446fb8d7e603992cc29e",
-          "timestamp_utc": "2026-07-31T22:37:52Z",
-          "url": "https://github.com/JesseBrown1980/FOLLOW-THE-IS-NOT-THE-WILL-AND-WAS/commit/b0ab4e83d4c975b094ee446fb8d7e603992cc29e"
-        },
-        {
-          "attribution_basis": "no_explicit_seat_proof",
-          "author_label": "Kevin Crutt",
-          "branch": "agent/timed-86400-flowes-x3x3-20260731",
           "github_actor": "kcrutt",
           "message_title": "Carry non-binary semantics into compact final",
           "seat": "unassigned",
@@ -2441,6 +2381,72 @@
           "sha": "307fc532a967d34e9e8a4f45dec2dc0c99750097",
           "timestamp_utc": "2026-07-31T22:06:02Z",
           "url": "https://github.com/JesseBrown1980/FOLLOW-THE-IS-NOT-THE-WILL-AND-WAS/commit/307fc532a967d34e9e8a4f45dec2dc0c99750097"
+        },
+        {
+          "attribution_basis": "no_explicit_seat_proof",
+          "author_label": "Kevin Crutt",
+          "branch": "agent/reviewer-clarity-v1-0-1-pointer",
+          "github_actor": "kcrutt",
+          "message_title": "Require sealed non-binary gradient evidence",
+          "seat": "unassigned",
+          "sha": "307fc532a967d34e9e8a4f45dec2dc0c99750097",
+          "timestamp_utc": "2026-07-31T22:06:02Z",
+          "url": "https://github.com/JesseBrown1980/FOLLOW-THE-IS-NOT-THE-WILL-AND-WAS/commit/307fc532a967d34e9e8a4f45dec2dc0c99750097"
+        },
+        {
+          "attribution_basis": "no_explicit_seat_proof",
+          "author_label": "Kevin Crutt",
+          "branch": "agent/publish-liris-sh-prelight-pointer",
+          "github_actor": "kcrutt",
+          "message_title": "Test full FLOWes gradient binding",
+          "seat": "unassigned",
+          "sha": "f8ff1755aef8000497e1f0cf73dadead2a8588ed",
+          "timestamp_utc": "2026-07-31T21:49:38Z",
+          "url": "https://github.com/JesseBrown1980/FOLLOW-THE-IS-NOT-THE-WILL-AND-WAS/commit/f8ff1755aef8000497e1f0cf73dadead2a8588ed"
+        },
+        {
+          "attribution_basis": "no_explicit_seat_proof",
+          "author_label": "Kevin Crutt",
+          "branch": "agent/reviewer-clarity-v1-0-1-pointer",
+          "github_actor": "kcrutt",
+          "message_title": "Test full FLOWes gradient binding",
+          "seat": "unassigned",
+          "sha": "f8ff1755aef8000497e1f0cf73dadead2a8588ed",
+          "timestamp_utc": "2026-07-31T21:49:38Z",
+          "url": "https://github.com/JesseBrown1980/FOLLOW-THE-IS-NOT-THE-WILL-AND-WAS/commit/f8ff1755aef8000497e1f0cf73dadead2a8588ed"
+        },
+        {
+          "attribution_basis": "no_explicit_seat_proof",
+          "author_label": "Kevin Crutt",
+          "branch": "agent/publish-liris-sh-prelight-pointer",
+          "github_actor": "kcrutt",
+          "message_title": "Add measured Rust 1.81 gradient semantics",
+          "seat": "unassigned",
+          "sha": "d9d439539f76430b3ca31cf4ac134c7a3c1d6a26",
+          "timestamp_utc": "2026-07-31T21:42:42Z",
+          "url": "https://github.com/JesseBrown1980/FOLLOW-THE-IS-NOT-THE-WILL-AND-WAS/commit/d9d439539f76430b3ca31cf4ac134c7a3c1d6a26"
+        },
+        {
+          "attribution_basis": "no_explicit_seat_proof",
+          "author_label": "Kevin Crutt",
+          "branch": "agent/reviewer-clarity-v1-0-1-pointer",
+          "github_actor": "kcrutt",
+          "message_title": "Add measured Rust 1.81 gradient semantics",
+          "seat": "unassigned",
+          "sha": "d9d439539f76430b3ca31cf4ac134c7a3c1d6a26",
+          "timestamp_utc": "2026-07-31T21:42:42Z",
+          "url": "https://github.com/JesseBrown1980/FOLLOW-THE-IS-NOT-THE-WILL-AND-WAS/commit/d9d439539f76430b3ca31cf4ac134c7a3c1d6a26"
+        },
+        {
+          "attribution_basis": "no_explicit_seat_proof",
+          "author_label": "Kevin Crutt",
+          "branch": "agent/publish-liris-sh-prelight-pointer",
+          "github_actor": "kcrutt",
+          "message_title": "Add fail-closed compact FLOWes final gate",
+          "seat": "unassigned",
+          "sha": "a514517034edcd5fc2be1f554d654fc1949f731b",
+          "timestamp_utc": "2026-07-31T21:18:40Z",
+          "url": "https://github.com/JesseBrown1980/FOLLOW-THE-IS-NOT-THE-WILL-AND-WAS/commit/a514517034edcd5fc2be1f554d654fc1949f731b"
         }
       ],
       "repo": "JesseBrown1980/FOLLOW-THE-IS-NOT-THE-WILL-AND-WAS",
@@ -4152,5 +4158,5 @@
   "schema": "ASOLARIA-THREE-SEAT-ACTIVITY-SNAPSHOT-V1",
   "seat_assertion": "three agents reported; untagged commits not attributable",
   "source": "GitHub public REST API",
-  "source_state_sha256": "4098e76eeefccf3f1c71b9226c9c335ac69982b9a3445fc2e98ba480fc4c8738"
+  "source_state_sha256": "6ff7bd93137bb0d95c6fd60676849d165ce7d1e0fcf2d029f3a46f111779a85d"
 }
