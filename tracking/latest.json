@@ -1,5 +1,5 @@
 {
-  "captured_at_utc": "2026-12-13T01:16:13Z",
+  "captured_at_utc": "2026-12-13T14:33:27Z",
   "registry_seats": [
     "seat-1",
     "seat-2",
@@ -1240,11 +1240,21 @@
         {
           "branch": "main",
           "conclusion": null,
+          "id": 49122134563,
+          "name": "Asolaria three-seat activity ledger",
+          "sha": "4dfefb4ab5e194e9398dbd223d59e4abdba30448",
+          "status": "in_progress",
+          "updated_at": "2026-12-13T14:33:20Z",
+          "url": "https://github.com/JesseBrown1980/asolaria-stone-to-moss/actions/runs/49122134563"
+        },
+        {
+          "branch": "main",
+          "conclusion": "success",
           "id": 49050154100,
           "name": "Asolaria three-seat activity ledger",
           "sha": "e79202f9eed1e24947ed2bf2fc10a8bd6ce8be67",
-          "status": "in_progress",
-          "updated_at": "2026-12-13T01:16:04Z",
+          "status": "completed",
+          "updated_at": "2026-12-13T01:16:37Z",
           "url": "https://github.com/JesseBrown1980/asolaria-stone-to-moss/actions/runs/49050154100"
         },
         {
@@ -1346,16 +1356,6 @@
           "status": "completed",
           "updated_at": "2026-12-07T03:35:00Z",
           "url": "https://github.com/JesseBrown1980/asolaria-stone-to-moss/actions/runs/47743283674"
-        },
-        {
-          "branch": "main",
-          "conclusion": "success",
-          "id": 47706935214,
-          "name": "Asolaria three-seat activity ledger",
-          "sha": "4bb0378ce5a8d4a27d0ba63cdd249c875f08dc6f",
-          "status": "completed",
-          "updated_at": "2026-12-06T21:56:55Z",
-          "url": "https://github.com/JesseBrown1980/asolaria-stone-to-moss/actions/runs/47706935214"
         }
       ]
     },
@@ -1622,7 +1622,7 @@
           "name": "pages build and deployment",
           "sha": "17677cb806e64f869e3028b1511c86970ed0c093",
           "status": "completed",
-          "updated_at": "2026-08-07T00:29:30Z",
+          "updated_at": "2026-12-13T11:24:49Z",
           "url": "https://github.com/JesseBrown1980/one-click/actions/runs/31134786991"
         },
         {
@@ -2513,7 +2513,7 @@
           "name": "Rust 1.81 + clippy (operator toolchain rule)",
           "sha": "c3f340fe60674883155817ec94c030128b7a0f51",
           "status": "completed",
-          "updated_at": "2026-08-07T00:49:28Z",
+          "updated_at": "2026-12-13T08:53:28Z",
           "url": "https://github.com/JesseBrown1980/FOLLOW-THE-IS-NOT-THE-WILL-AND-WAS/actions/runs/31135942275"
         },
         {
@@ -2523,7 +2523,7 @@
           "name": "Public IS tournament",
           "sha": "c3f340fe60674883155817ec94c030128b7a0f51",
           "status": "completed",
-          "updated_at": "2026-08-07T00:50:34Z",
+          "updated_at": "2026-12-13T08:53:36Z",
           "url": "https://github.com/JesseBrown1980/FOLLOW-THE-IS-NOT-THE-WILL-AND-WAS/actions/runs/31135942238"
         },
         {
@@ -2533,7 +2533,7 @@
           "name": "Public IS tournament",
           "sha": "92676902c03c94675b391cb783d87f83016f104b",
           "status": "completed",
-          "updated_at": "2026-08-06T22:55:07Z",
+          "updated_at": "2026-12-13T08:38:58Z",
           "url": "https://github.com/JesseBrown1980/FOLLOW-THE-IS-NOT-THE-WILL-AND-WAS/actions/runs/31127016164"
         },
         {
@@ -2543,7 +2543,7 @@
           "name": "Rust 1.81 + clippy (operator toolchain rule)",
           "sha": "92676902c03c94675b391cb783d87f83016f104b",
           "status": "completed",
-          "updated_at": "2026-08-06T22:46:50Z",
+          "updated_at": "2026-12-13T08:38:03Z",
           "url": "https://github.com/JesseBrown1980/FOLLOW-THE-IS-NOT-THE-WILL-AND-WAS/actions/runs/31127016158"
         },
         {
@@ -2553,7 +2553,7 @@
           "name": "Rust 1.81 + clippy (operator toolchain rule)",
           "sha": "aaa1131d98c49bf249429781a73aa4ad8351bbff",
           "status": "completed",
-          "updated_at": "2026-08-06T22:43:27Z",
+          "updated_at": "2026-12-13T08:37:51Z",
           "url": "https://github.com/JesseBrown1980/FOLLOW-THE-IS-NOT-THE-WILL-AND-WAS/actions/runs/31126507114"
         },
         {
@@ -2563,7 +2563,7 @@
           "name": "Public IS tournament",
           "sha": "aaa1131d98c49bf249429781a73aa4ad8351bbff",
           "status": "completed",
-          "updated_at": "2026-08-06T22:40:53Z",
+          "updated_at": "2026-12-13T08:37:36Z",
           "url": "https://github.com/JesseBrown1980/FOLLOW-THE-IS-NOT-THE-WILL-AND-WAS/actions/runs/31126507104"
         }
       ]
@@ -3554,7 +3554,7 @@
           "name": "Rust 1.81 + clippy (operator toolchain rule)",
           "sha": "3f9f42dab6247c40b30921b253e3f73c9e942ca5",
           "status": "completed",
-          "updated_at": "2026-08-08T21:07:42Z",
+          "updated_at": "2026-12-13T12:09:09Z",
           "url": "https://github.com/JesseBrown1980/ASOLARIA-UNIVERSE-SIMULATOR-with-gravity-light-time-space-color-rime-winding-drills/actions/runs/31278547319"
         },
         {
@@ -3564,7 +3564,7 @@
           "name": "pages build and deployment",
           "sha": "3f9f42dab6247c40b30921b253e3f73c9e942ca5",
           "status": "completed",
-          "updated_at": "2026-08-08T21:07:48Z",
+          "updated_at": "2026-12-13T12:09:10Z",
           "url": "https://github.com/JesseBrown1980/ASOLARIA-UNIVERSE-SIMULATOR-with-gravity-light-time-space-color-rime-winding-drills/actions/runs/31278547302"
         },
         {
@@ -3574,7 +3574,7 @@
           "name": "Rust 1.81 + clippy (operator toolchain rule)",
           "sha": "ca10c116aba735799d01d44310badcacc359c6a8",
           "status": "completed",
-          "updated_at": "2026-08-08T21:07:39Z",
+          "updated_at": "2026-12-13T12:09:09Z",
           "url": "https://github.com/JesseBrown1980/ASOLARIA-UNIVERSE-SIMULATOR-with-gravity-light-time-space-color-rime-winding-drills/actions/runs/31278546569"
         },
         {
@@ -3584,7 +3584,7 @@
           "name": "Rust 1.81 + clippy (operator toolchain rule)",
           "sha": "8a45d58aa81273127950568e74a1e3eca7138d6a",
           "status": "completed",
-          "updated_at": "2026-08-08T21:07:33Z",
+          "updated_at": "2026-12-13T12:09:08Z",
           "url": "https://github.com/JesseBrown1980/ASOLARIA-UNIVERSE-SIMULATOR-with-gravity-light-time-space-color-rime-winding-drills/actions/runs/31278545981"
         },
         {
@@ -3594,7 +3594,7 @@
           "name": "Rust 1.81 + clippy (operator toolchain rule)",
           "sha": "0551d0f2661667c2d8e9565e6b74a74e16690943",
           "status": "completed",
-          "updated_at": "2026-08-08T21:07:34Z",
+          "updated_at": "2026-12-13T12:09:09Z",
           "url": "https://github.com/JesseBrown1980/ASOLARIA-UNIVERSE-SIMULATOR-with-gravity-light-time-space-color-rime-winding-drills/actions/runs/31278545328"
         },
         {
@@ -3604,7 +3604,7 @@
           "name": "Rust 1.81 + clippy (operator toolchain rule)",
           "sha": "d577de05f9dc8177121754ecd279bd206dd7711e",
           "status": "completed",
-          "updated_at": "2026-08-08T21:07:32Z",
+          "updated_at": "2026-12-13T12:09:08Z",
           "url": "https://github.com/JesseBrown1980/ASOLARIA-UNIVERSE-SIMULATOR-with-gravity-light-time-space-color-rime-winding-drills/actions/runs/31278544799"
         },
         {
@@ -3614,7 +3614,7 @@
           "name": "Rust 1.81 + clippy (operator toolchain rule)",
           "sha": "2dba9aaa1a6f94d7527b93d992555a0d9247c8c7",
           "status": "completed",
-          "updated_at": "2026-08-08T21:07:30Z",
+          "updated_at": "2026-12-13T12:09:08Z",
           "url": "https://github.com/JesseBrown1980/ASOLARIA-UNIVERSE-SIMULATOR-with-gravity-light-time-space-color-rime-winding-drills/actions/runs/31278544082"
         },
         {
@@ -3624,7 +3624,7 @@
           "name": "Rust 1.81 + clippy (operator toolchain rule)",
           "sha": "5b33afefe8cbfd55b13095ec95f5d19002d98f7c",
           "status": "completed",
-          "updated_at": "2026-08-06T22:44:11Z",
+          "updated_at": "2026-12-13T07:17:06Z",
           "url": "https://github.com/JesseBrown1980/ASOLARIA-UNIVERSE-SIMULATOR-with-gravity-light-time-space-color-rime-winding-drills/actions/runs/31127971638"
         },
         {
@@ -3634,7 +3634,7 @@
           "name": "Rust 1.81 + clippy (operator toolchain rule)",
           "sha": "28f7eb11f9537571225716f5e049c759ce18a36d",
           "status": "completed",
-          "updated_at": "2026-08-06T22:37:51Z",
+          "updated_at": "2026-12-13T07:16:18Z",
           "url": "https://github.com/JesseBrown1980/ASOLARIA-UNIVERSE-SIMULATOR-with-gravity-light-time-space-color-rime-winding-drills/actions/runs/31127920578"
         },
         {
@@ -3644,7 +3644,7 @@
           "name": "Rust 1.81 + clippy (operator toolchain rule)",
           "sha": "6db0960c93f4515e1008902c207322cfdd57d354",
           "status": "completed",
-          "updated_at": "2026-08-06T21:06:05Z",
+          "updated_at": "2026-12-13T07:08:47Z",
           "url": "https://github.com/JesseBrown1980/ASOLARIA-UNIVERSE-SIMULATOR-with-gravity-light-time-space-color-rime-winding-drills/actions/runs/31123453090"
         },
         {
@@ -3654,7 +3654,7 @@
           "name": "Rust 1.81 + clippy (operator toolchain rule)",
           "sha": "f740cd92a11817abdc87fbfd7e33f0b5a9753c5d",
           "status": "completed",
-          "updated_at": "2026-08-06T19:57:36Z",
+          "updated_at": "2026-12-13T07:02:14Z",
           "url": "https://github.com/JesseBrown1980/ASOLARIA-UNIVERSE-SIMULATOR-with-gravity-light-time-space-color-rime-winding-drills/actions/runs/31123411771"
         },
         {
@@ -3664,7 +3664,7 @@
           "name": "Rust 1.81 + clippy (operator toolchain rule)",
           "sha": "b24e22202631308b0a5dce5b1f91c95ca4af1462",
           "status": "completed",
-          "updated_at": "2026-08-06T22:37:04Z",
+          "updated_at": "2026-12-13T07:16:14Z",
           "url": "https://github.com/JesseBrown1980/ASOLARIA-UNIVERSE-SIMULATOR-with-gravity-light-time-space-color-rime-winding-drills/actions/runs/31123333085"
         }
       ]
@@ -4083,7 +4083,7 @@
           "name": "pages build and deployment",
           "sha": "56de9ee137f204452d7dff41f7b1e953b6ff5c3e",
           "status": "completed",
-          "updated_at": "2026-08-09T04:31:01Z",
+          "updated_at": "2026-12-13T12:05:37Z",
           "url": "https://github.com/JesseBrown1980/RAINBOR/actions/runs/31294712519"
         },
         {
@@ -4093,7 +4093,7 @@
           "name": "pages build and deployment",
           "sha": "e8ab00a1f5e73a6a2936da19ea3c4e9cdc89047d",
           "status": "completed",
-          "updated_at": "2026-08-09T01:13:53Z",
+          "updated_at": "2026-12-13T11:53:24Z",
           "url": "https://github.com/JesseBrown1980/RAINBOR/actions/runs/31287834766"
         },
         {
@@ -4103,7 +4103,7 @@
           "name": "pages build and deployment",
           "sha": "28730f7672e2968dfd84f69315f400a0cdad12bc",
           "status": "completed",
-          "updated_at": "2026-08-08T22:42:50Z",
+          "updated_at": "2026-12-13T11:43:12Z",
           "url": "https://github.com/JesseBrown1980/RAINBOR/actions/runs/31282312334"
         },
         {
@@ -4113,7 +4113,7 @@
           "name": "pages build and deployment",
           "sha": "1bb1a6397fac2643a9c773b9b0fc0f7934dfa3c2",
           "status": "completed",
-          "updated_at": "2026-08-08T22:41:14Z",
+          "updated_at": "2026-12-13T11:43:07Z",
           "url": "https://github.com/JesseBrown1980/RAINBOR/actions/runs/31282250671"
         },
         {
@@ -4123,7 +4123,7 @@
           "name": "pages build and deployment",
           "sha": "ee49bd512443cf448e7f0bcbea9ab9bad8992d64",
           "status": "completed",
-          "updated_at": "2026-08-08T22:36:29Z",
+          "updated_at": "2026-12-13T11:42:55Z",
           "url": "https://github.com/JesseBrown1980/RAINBOR/actions/runs/31282072209"
         },
         {
@@ -4133,7 +4133,7 @@
           "name": "pages build and deployment",
           "sha": "9a153d8d6bfa9e2828129b6e9875b895f434aea4",
           "status": "completed",
-          "updated_at": "2026-08-08T22:35:25Z",
+          "updated_at": "2026-12-13T11:42:52Z",
           "url": "https://github.com/JesseBrown1980/RAINBOR/actions/runs/31282028773"
         },
         {
@@ -4143,7 +4143,7 @@
           "name": "pages build and deployment",
           "sha": "26dacc286dfc96cadee068cc1f0cd81c3d30ad1a",
           "status": "completed",
-          "updated_at": "2026-08-08T21:32:23Z",
+          "updated_at": "2026-12-13T11:37:47Z",
           "url": "https://github.com/JesseBrown1980/RAINBOR/actions/runs/31279537154"
         }
       ]
@@ -4152,5 +4152,5 @@
   "schema": "ASOLARIA-THREE-SEAT-ACTIVITY-SNAPSHOT-V1",
   "seat_assertion": "three agents reported; untagged commits not attributable",
   "source": "GitHub public REST API",
-  "source_state_sha256": "e998f3f6346054c4b2e3a67443b65f3240ab7f5efb99652108a28334fde42ea3"
+  "source_state_sha256": "ebe3bf345bcac692b6a6b5e364359db56a0c7a25ae851d36f267063d166e4c81"
 }
