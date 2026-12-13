@@ -1,5 +1,5 @@
 {
-  "captured_at_utc": "2026-12-12T08:49:06Z",
+  "captured_at_utc": "2026-12-13T01:16:13Z",
   "registry_seats": [
     "seat-1",
     "seat-2",
@@ -1240,11 +1240,21 @@
         {
           "branch": "main",
           "conclusion": null,
+          "id": 49050154100,
+          "name": "Asolaria three-seat activity ledger",
+          "sha": "e79202f9eed1e24947ed2bf2fc10a8bd6ce8be67",
+          "status": "in_progress",
+          "updated_at": "2026-12-13T01:16:04Z",
+          "url": "https://github.com/JesseBrown1980/asolaria-stone-to-moss/actions/runs/49050154100"
+        },
+        {
+          "branch": "main",
+          "conclusion": "success",
           "id": 48954264670,
           "name": "Asolaria three-seat activity ledger",
           "sha": "013ead0484379cacb8cd053e9cf39e7ddb92d8bc",
-          "status": "in_progress",
-          "updated_at": "2026-12-12T08:48:54Z",
+          "status": "completed",
+          "updated_at": "2026-12-12T08:49:47Z",
           "url": "https://github.com/JesseBrown1980/asolaria-stone-to-moss/actions/runs/48954264670"
         },
         {
@@ -1346,16 +1356,6 @@
           "status": "completed",
           "updated_at": "2026-12-06T21:56:55Z",
           "url": "https://github.com/JesseBrown1980/asolaria-stone-to-moss/actions/runs/47706935214"
-        },
-        {
-          "branch": "main",
-          "conclusion": "success",
-          "id": 47656185545,
-          "name": "Asolaria three-seat activity ledger",
-          "sha": "0ecc015ad6e937a8ac805389883f7c32a0bbf00a",
-          "status": "completed",
-          "updated_at": "2026-12-06T13:39:36Z",
-          "url": "https://github.com/JesseBrown1980/asolaria-stone-to-moss/actions/runs/47656185545"
         }
       ]
     },
@@ -1632,7 +1632,7 @@
           "name": "pages build and deployment",
           "sha": "1d0a21a95610d1b7b31070637d040ba364db821c",
           "status": "completed",
-          "updated_at": "2026-08-02T17:47:41Z",
+          "updated_at": "2026-12-12T21:02:25Z",
           "url": "https://github.com/JesseBrown1980/one-click/actions/runs/30759636603"
         },
         {
@@ -1642,7 +1642,7 @@
           "name": "pages build and deployment",
           "sha": "fe4c2c2dc820802e3749d9b7227ae6c1cca3d670",
           "status": "completed",
-          "updated_at": "2026-08-01T16:55:27Z",
+          "updated_at": "2026-12-12T19:25:27Z",
           "url": "https://github.com/JesseBrown1980/one-click/actions/runs/30709176346"
         }
       ]
@@ -4152,5 +4152,5 @@
   "schema": "ASOLARIA-THREE-SEAT-ACTIVITY-SNAPSHOT-V1",
   "seat_assertion": "three agents reported; untagged commits not attributable",
   "source": "GitHub public REST API",
-  "source_state_sha256": "05691ec9e47123b7dad375d3be025c8efdc159e8751d7f1e4e5e095fa7b88064"
+  "source_state_sha256": "e998f3f6346054c4b2e3a67443b65f3240ab7f5efb99652108a28334fde42ea3"
 }
