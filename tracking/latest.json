@@ -1,5 +1,5 @@
 {
-  "captured_at_utc": "2026-12-29T12:44:55Z",
+  "captured_at_utc": "2026-12-29T20:50:30Z",
   "registry_seats": [
     "seat-1",
     "seat-2",
@@ -1240,11 +1240,21 @@
         {
           "branch": "main",
           "conclusion": null,
+          "id": 52611015891,
+          "name": "Asolaria three-seat activity ledger",
+          "sha": "e8dbcf02d1aaf1d6536deb1e48fd9fca1d57a5c6",
+          "status": "in_progress",
+          "updated_at": "2026-12-29T20:50:19Z",
+          "url": "https://github.com/JesseBrown1980/asolaria-stone-to-moss/actions/runs/52611015891"
+        },
+        {
+          "branch": "main",
+          "conclusion": "success",
           "id": 52523324847,
           "name": "Asolaria three-seat activity ledger",
           "sha": "cb91b7d9cc2ee384c0610bf97cf91265a074090d",
-          "status": "in_progress",
-          "updated_at": "2026-12-29T12:44:45Z",
+          "status": "completed",
+          "updated_at": "2026-12-29T12:45:38Z",
           "url": "https://github.com/JesseBrown1980/asolaria-stone-to-moss/actions/runs/52523324847"
         },
         {
@@ -1346,16 +1356,6 @@
           "status": "completed",
           "updated_at": "2026-12-26T16:30:17Z",
           "url": "https://github.com/JesseBrown1980/asolaria-stone-to-moss/actions/runs/51975499995"
-        },
-        {
-          "branch": "main",
-          "conclusion": "success",
-          "id": 51933235636,
-          "name": "Asolaria three-seat activity ledger",
-          "sha": "076aa1efc339f3ea7849bd9cdd4dc5f1201127e4",
-          "status": "completed",
-          "updated_at": "2026-12-26T10:15:27Z",
-          "url": "https://github.com/JesseBrown1980/asolaria-stone-to-moss/actions/runs/51933235636"
         }
       ]
     },
@@ -4152,5 +4152,5 @@
   "schema": "ASOLARIA-THREE-SEAT-ACTIVITY-SNAPSHOT-V1",
   "seat_assertion": "three agents reported; untagged commits not attributable",
   "source": "GitHub public REST API",
-  "source_state_sha256": "0e7ab86ab9d00650b6eec029a281e8576e71650e3d68e85e329c328b67533a61"
+  "source_state_sha256": "131f86db5a9832984de6acba2a407679d595f4720a11bb3e428deed4a6763675"
 }
